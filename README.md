@@ -1,6 +1,6 @@
 # 네이버 노출 추적기
 
-두 센터(리부트 철산 / 팀포이즈 광교)의 네이버 검색 노출을 매일 자동으로 기록하고
+네 곳(리부트 철산 / 팀포이즈 광교 / 슬릭부스트 외대 / 서울최고이비인후과 건대, 뒤 둘은 2026-12-23 추가)의 네이버 검색 노출을 매일 자동으로 기록하고
 GitHub Pages 대시보드로 보여준다. 서버비 0원, GitHub Actions만 사용.
 
 - **플레이스**: 지역검색 API로 상위 5위 안에서의 위치 (API가 5개까지만 준다 — 그 밖은 측정 불가)
@@ -90,7 +90,7 @@ python src/build_dashboard.py  # docs/index.html 생성
 | 컬럼 | 의미 |
 |---|---|
 | `date` | KST 날짜 |
-| `center` | `Reboot` / `TeamPoise` |
+| `center` | `Reboot` / `TeamPoise` / `SleekBoostHUFS` / `ChoigoENT` |
 | `keyword` | 검색어 |
 | `surface` | `place` / `blog` |
 | `our_rank` | 우리 순위. **빈 값 = 확인 범위 안에 없음** |
