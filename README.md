@@ -72,7 +72,7 @@ Settings → Pages → Source: **Deploy from a branch** → Branch: `main`, 폴�
 ### 6. 첫 실행
 
 Actions 탭 → "네이버 노출 추적" → **Run workflow**.
-이후 매일 KST 09:00에 자동 실행된다.
+이후 매일 KST 07:37에 자동 실행되고, 밀리거나 빠진 날은 10:37 예비 실행이 채운다 (그날 기록이 있으면 예비 실행은 바로 끝난다).
 
 ---
 
