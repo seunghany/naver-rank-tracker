@@ -239,7 +239,20 @@ centers:
       - 외대하이록스
     brand_keywords:
       - 슬릭부스트외대점
-    competitors: []
+    # 같은 상권 경쟁 헬스장 — 2026-12-23 첫 수집에서 상위 5위 안에 잡힌 곳 (사용자 결정). 지점 통합 이름으로 잡는다.
+    competitors:
+      - label: 에이치짐
+        aliases:
+          - 에이치짐
+      - label: 짐구공
+        aliases:
+          - 짐구공
+      - label: 휘트니스엠
+        aliases:
+          - 휘트니스엠
+      - label: 아크로짐
+        aliases:
+          - 아크로짐
 
   - name: ChoigoENT
     label: 서울최고이비인후과(건대)
